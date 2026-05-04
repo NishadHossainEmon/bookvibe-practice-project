@@ -18,7 +18,7 @@ const ListedWishList = ({ sortingType }) => {
   if (filteredReadList.length === 0) {
     return (
       <div className="bg-gray-100 p-20 mt-3.5 rounded-xl">
-        <h2 className="font-semibold text-black text-5xl text-center">
+        <h2 className="font-semibold text-black text-3xl lg:text-5xl text-center">
           Books are not available
         </h2>
       </div>

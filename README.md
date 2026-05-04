@@ -1,16 +1,18 @@
-# React + Vite
+Book Vibe is a fully responsive book management web app where users can explore books, track their reading progress, and manage their personal wishlist — all in one place.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔧 Tech Stack:
+→ React 19 + React Router
+→ Tailwind CSS + DaisyUI
+→ Context API (Global State Management)
+→ Recharts (Data Visualization)
+→ React Toastify & React Tabs
 
-Currently, two official plugins are available:
+✨ Key Features:
+✅ Browse books with dynamic card UI
+✅ View detailed info for each book
+✅ Mark books as "Read" or add to "Wishlist"
+✅ Sort listed books by Pages or Ratings
+✅ Beautiful spike chart showing page counts
+✅ Fully responsive with mobile hamburger menu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Live Link : https://meek-pegasus-102a47.netlify.app/

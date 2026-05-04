@@ -89,7 +89,7 @@ const NavBar = () => {
                   </li>
                   <li>
                     <NavLink
-                      to={"/pages-to-read"}
+                      to={"/chart"}
                       className={({ isActive }) =>
                         `${isActive ? "text-green-500 border border-green-500" : ""} font-semibold`
                       }
