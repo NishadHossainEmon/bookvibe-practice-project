@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "daisyui/daisyui.css";
+
+* {
+  font-family: "Work Sans", sans-serif;
+}
